@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindSpace | Relaxation and Self-Care</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+
+<header>
+ <a href="../index.html" class="logo">mindspace.</a>
+ <div class="menu-container">
+  <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="dropdownMenu">Menu ☰</button>
+  <div class="dropdown-menu" id="dropdownMenu"><nav aria-label="Main navigation"><a href="../index.html" class="">Home</a><a href="../pages/about.html" class="">About</a><a href="../pages/school-stress.html" class="">School Stress</a><a href="../pages/study-habits.html" class="">Study Habits</a><a href="../pages/self-care.html" class="active" aria-current="page">Self-Care</a><a href="../pages/get-support.html" class="">Get Support</a><a href="../pages/contact-feedback.html" class="">Feedback</a><a href="faq.html" class="">FAQ</a></nav></div>
+ </div>
+</header>
+
+<main class="page" id="selfcare">
+
+<div class="columns">
+ <div><div class="eyebrow">Relaxation and self-care</div><h1>Make room for a reset.</h1>
+ <p>Taking care of yourself can start with small things. You do not need a perfect routine; choose what feels helpful today.</p>
+ <h3 style="margin-top:25px;">Small ways to take a pause</h3>
+ <p><strong>Step away for a moment.</strong> Look away from your screen and rest your eyes.</p>
+ <p><strong>Take a few slow breaths.</strong> Let your shoulders relax and give yourself a quiet pause.</p>
+ <p><strong>Do something you enjoy.</strong> Listen to music, draw, read, or spend time on a hobby.</p>
+ <p><strong>Give rest a place in your day.</strong> Sleep and downtime matter too.</p></div>
+ <div><div class="self-art"><svg viewBox="0 0 120 120" fill="none" stroke="#344d43" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Line illustration of a warm cup"><path d="M43 35 C35 27 49 22 43 14"/><path d="M60 35 C52 27 66 22 60 14"/><path d="M77 35 C69 27 83 22 77 14"/><path d="M28 43 H88 L82 83 Q80 91 72 91 H44 Q36 91 34 83 Z"/><path d="M88 50 H96 Q108 50 104 65 Q102 76 85 76"/><path d="M25 99 Q58 108 96 99"/></svg></div><div class="art-quote">A short break is still a useful break.</div></div>
+</div>
+
+
+<figure class="photo-feature">
+ <img src="https://images.unsplash.com/photo-1772267692484-5e54d9645e12?auto=format&fit=crop&w=1400&q=85" alt="A person meditating outdoors in a peaceful garden" loading="lazy">
+ <figcaption>Make room for a quiet pause. Photo by sammy swae on <a href="https://unsplash.com/photos/a-woman-meditating-outdoors-in-a-serene-garden-setting-p_9MGaR7jvU" target="_blank" rel="noopener">Unsplash</a>.</figcaption>
+</figure>
+
+<div class="local-image-gallery" aria-label="MindSpace illustrations">
+<figure class="local-image-card">
+ <img src="../images/selfcare-leaf.svg" alt="A leafy plant illustration" loading="lazy">
+ <figcaption>Make room for rest</figcaption>
+</figure>
+<figure class="local-image-card">
+ <img src="../images/selfcare-cup.svg" alt="A warm cup illustration" loading="lazy">
+ <figcaption>Take a quiet pause</figcaption>
+</figure>
+</div>
+</main>
+
+<footer><span>mindspace. &nbsp; <span>Relaxation and Self-Care</span></span><span>Next: Get Support →</span></footer>
+
+</body>
+</html>
