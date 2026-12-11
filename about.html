@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindSpace | About MindSpace</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+
+<header>
+ <a href="../index.html" class="logo">mindspace.</a>
+ <div class="menu-container">
+  <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="dropdownMenu">Menu ☰</button>
+  <div class="dropdown-menu" id="dropdownMenu"><nav aria-label="Main navigation"><a href="../index.html" class="">Home</a><a href="../pages/about.html" class="active" aria-current="page">About</a><a href="../pages/school-stress.html" class="">School Stress</a><a href="../pages/study-habits.html" class="">Study Habits</a><a href="../pages/self-care.html" class="">Self-Care</a><a href="../pages/get-support.html" class="">Get Support</a><a href="../pages/contact-feedback.html" class="">Feedback</a><a href="faq.html" class="">FAQ</a></nav></div>
+ </div>
+</header>
+
+<main class="page" id="about">
+
+<div class="columns">
+ <div>
+  <div class="eyebrow">A little about us</div>
+  <h1>A space made with students in mind.</h1>
+  <p>MindSpace is a small guide for students who are learning to balance school, responsibilities, and time for themselves.</p>
+  <p>It brings together simple information and everyday ideas that may help make stressful school days feel more manageable.</p>
+  <p class="small" style="margin-top:22px;">This website is for general information. It does not replace advice from a qualified professional.</p>
+ </div>
+ <div class="info-box">
+  <div class="quote-mark">“</div><h3>What you'll find here</h3>
+  <div class="info-row"><strong>01</strong> Understand school stress</div>
+  <div class="info-row"><strong>02</strong> Build study habits that work for you</div>
+  <div class="info-row"><strong>03</strong> Find small ways to rest and ask for support</div>
+  <button class="pill" onclick="showTagMessage('simple')">Simple ideas</button>
+  <button class="pill" onclick="showTagMessage('student')">Student-friendly</button>
+  <button class="pill" onclick="showTagMessage('reminder')">A gentle reminder</button>
+  <div class="tag-message" id="tagMessage" aria-live="polite"></div>
+ </div>
+</div>
+
+
+<figure class="photo-feature">
+ <img src="https://images.unsplash.com/photo-1758270704787-615782711641?auto=format&fit=crop&w=1400&q=85" alt="Students talking and studying together in a lecture hall" loading="lazy">
+ <figcaption>Learning is easier when we feel connected. Photo by Vitaly Gariev on <a href="https://unsplash.com/photos/students-talking-and-studying-in-a-lecture-hall-wAgfqXpYqug" target="_blank" rel="noopener">Unsplash</a>.</figcaption>
+</figure>
+
+<div class="local-image-gallery" aria-label="MindSpace illustrations">
+<figure class="local-image-card">
+ <img src="../images/about-community.svg" alt="Three people standing together to represent student community" loading="lazy">
+ <figcaption>Supportive connections matter</figcaption>
+</figure>
+<figure class="local-image-card">
+ <img src="../images/about-book.svg" alt="An open book illustration" loading="lazy">
+ <figcaption>Learning at your own pace</figcaption>
+</figure>
+</div>
+</main>
+
+<footer><span>mindspace. &nbsp; <span>About MindSpace</span></span><span>Made for students, one step at a time.</span></footer>
+
+</body>
+</html>
