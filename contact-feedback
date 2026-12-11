@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindSpace | Contact and Feedback</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body>
+
+<header>
+ <a href="../index.html" class="logo">mindspace.</a>
+ <div class="menu-container">
+  <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="dropdownMenu">Menu ☰</button>
+  <div class="dropdown-menu" id="dropdownMenu"><nav aria-label="Main navigation"><a href="../index.html" class="">Home</a><a href="../pages/about.html" class="">About</a><a href="../pages/school-stress.html" class="">School Stress</a><a href="../pages/study-habits.html" class="">Study Habits</a><a href="../pages/self-care.html" class="">Self-Care</a><a href="../pages/get-support.html" class="">Get Support</a><a href="../pages/contact-feedback.html" class="active" aria-current="page">Feedback</a><a href="faq.html" class="">FAQ</a></nav></div>
+ </div>
+</header>
+
+<main class="page" id="feedback">
+
+<div class="columns">
+ <div><div class="eyebrow">Contact and feedback</div><h1>Your thoughts are welcome.</h1>
+ <p>Have a suggestion or an idea that could make this guide more helpful? Leave a note below.</p>
+ <div class="info-box" style="margin-top:25px;"><h3>A small reminder</h3><p class="small">Please do not include private or sensitive personal information in your message.</p></div>
+ </div>
+ <form id="feedbackForm">
+  <h3>Send a note</h3>
+  <div class="form-columns">
+   <input type="text" name="name" placeholder="Name" aria-label="Name" required>
+   <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+  </div>
+  <select name="topic" aria-label="Feedback topic" required>
+   <option value="">What is your feedback about?</option><option>Website design</option><option>School stress</option><option>Study habits</option><option>Self-care</option><option>Get support</option><option>Other</option>
+  </select>
+  <textarea name="message" placeholder="Message" aria-label="Message" required></textarea>
+  <label class="form-check"><input type="checkbox" required> I agree to share this feedback.</label>
+  <button type="submit" class="button">Send feedback</button>
+  <p class="small" style="margin-top:10px;">This is a design mock-up. The form is not connected to a mailbox.</p>
+  <p class="small" id="formMessage" aria-live="polite"></p>
+ </form>
+</div>
+
+</main>
+
+<footer><span>mindspace. &nbsp; <span>Contact and Feedback</span></span><span>Thanks for visiting MindSpace.</span></footer>
+
+</body>
+</html>
